@@ -83,7 +83,7 @@ jobs:
           retention-days: 7
 
   ios:
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 45
     needs: test
     steps:
